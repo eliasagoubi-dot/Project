@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FrontDeskAI.com — 24/7 AI Receptionist & Scheduler for Small Businesses</title>
+  <meta name="description" content="FrontDesk AI answers your business phone 24/7, books appointments, handles reschedules, and sends call summaries—so you never miss customers." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="FrontDeskAI.com — 24/7 AI Receptionist & Scheduler" />
+  <meta property="og:url" content="https://frontdeskai.com" />
+  <meta property="og:description" content="Answer calls 24/7, book appointments, and get instant summaries. Built for small businesses." />
+  <meta property="og:type" content="website" />
+
+  <!-- Tailwind CDN (for fast MVP). For production, compile Tailwind. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Helvetica", "Arial", "Apple Color Emoji", "Segoe UI Emoji"],
+          },
+          boxShadow: {
+            soft: "0 10px 30px rgba(0,0,0,0.08)",
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Smooth scroll */
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+
+  <!-- Top announcement -->
+  <div class="bg-slate-950 text-white">
+    <div class="mx-auto max-w-7xl px-4 py-2 text-sm flex items-center justify-between">
+      <p class="opacity-90">Now onboarding a limited number of San Diego beta businesses.</p>
+      <a href="#demo" class="underline underline-offset-4 hover:opacity-90">Book a demo</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <div class="h-10 w-10 rounded-2xl bg-slate-950 text-white grid place-items-center font-bold">FD</div>
+        <div>
+          <div class="font-semibold leading-5">FrontDesk AI</div>
+          <div class="text-xs text-slate-600">24/7 receptionist + scheduler</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#features" class="text-slate-700 hover:text-slate-950">Features</a>
+        <a href="#testimonials" class="text-slate-700 hover:text-slate-950">Testimonials</a>
+        <a href="#how" class="text-slate-700 hover:text-slate-950">How it works</a>
+        <a href="#pricing" class="text-slate-700 hover:text-slate-950">Pricing</a>
+        <a href="#faq" class="text-slate-700 hover:text-slate-950">FAQ</a>
+        <a href="#privacy" class="text-slate-700 hover:text-slate-950">Privacy</a>
+        <a href="#terms" class="text-slate-700 hover:text-slate-950">Terms</a>
+        <a href="#demo" class="inline-flex items-center rounded-xl bg-slate-950 px-4 py-2 text-white font-medium shadow-soft hover:opacity-95">Get started</a>
+      </nav>
+
+      <button id="menuBtn" class="md:hidden inline-flex items-center justify-center rounded-xl border border-slate-200 px-3 py-2 text-sm">
+        Menu
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white">
+      <div class="mx-auto max-w-7xl px-4 py-3 flex flex-col gap-3 text-sm">
+        <a href="#features" class="text-slate-700">Features</a>
+        <a href="#testimonials" class="text-slate-700">Testimonials</a>
+        <a href="#how" class="text-slate-700">How it works</a>
+        <a href="#pricing" class="text-slate-700">Pricing</a>
+        <a href="#faq" class="text-slate-700">FAQ</a>
+        <a href="#privacy" class="text-slate-700">Privacy</a>
+        <a href="#terms" class="text-slate-700">Terms</a>
+        <a href="#demo" class="inline-flex items-center justify-center rounded-xl bg-slate-950 px-4 py-2 text-white font-medium">Get started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="mx-auto max-w-7xl px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="inline-flex items-center gap-2 rounded-full border border-slate-200 px-3 py-1 text-sm text-slate-700">
+          <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+          24/7 live answering • Appointment booking • Instant summaries
+        </p>
+
+        <h1 class="mt-5 text-4xl md:text-5xl font-semibold tracking-tight">
+          Stop missing calls.
+          <span class="text-slate-500">Start booking more appointments.</span>
+        </h1>
+
+        <p class="mt-5 text-lg text-slate-700 leading-relaxed">
+          FrontDesk AI answers your business phone <span class="font-medium">24/7</span>, books appointments, handles reschedules, and sends you a clean summary of every call—so you can focus on running the business.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="#demo" class="inline-flex items-center justify-center rounded-2xl bg-slate-950 px-6 py-3 text-white font-medium shadow-soft hover:opacity-95">
+            Book a demo
+          </a>
+          <a href="#pricing" class="inline-flex items-center justify-center rounded-2xl border border-slate-200 px-6 py-3 font-medium text-slate-900 hover:bg-slate-50">
+            View pricing
+          </a>
+        </div>
+
+        <div class="mt-8 grid grid-cols-3 gap-4 text-sm">
+          <div class="rounded-2xl border border-slate-200 p-4">
+            <div class="font-semibold">24/7</div>
+            <div class="text-slate-600 mt-1">Answering</div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 p-4">
+            <div class="font-semibold">1–Click</div>
+            <div class="text-slate-600 mt-1">Escalation</div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 p-4">
+            <div class="font-semibold">Instant</div>
+            <div class="text-slate-600 mt-1">Summaries</div>
+          </div>
+        </div>
+
+        <p class="mt-6 text-xs text-slate-500">
+          Built for appointment‑based small businesses (med spas, salons, clinics, auto, cleaning, and more).
+        </p>
+      </div>
+
+      <!-- Hero card -->
+      <div class="relative">
+        <div class="rounded-3xl border border-slate-200 shadow-soft p-6 bg-white">
+          <div class="flex items-center justify-between">
+            <div>
+              <div class="text-sm text-slate-600">Incoming call</div>
+              <div class="font-semibold">New Client — “Botox consult”</div>
+            </div>
+            <span class="rounded-full bg-emerald-50 text-emerald-700 text-xs px-3 py-1 font-medium">Booked</span>
+          </div>
+
+          <div class="mt-5 rounded-2xl bg-slate-50 p-4">
+            <div class="text-sm font-semibold">Call summary</div>
+            <p class="mt-2 text-sm text-slate-700 leading-relaxed">
+              Caller: Sarah M. • New client • Interested in Botox • Prefers weekday afternoons • Booked Thu 3:30pm.
+            </p>
+            <div class="mt-3 text-sm font-semibold">Next steps</div>
+            <ul class="mt-2 text-sm text-slate-700 list-disc pl-5 space-y-1">
+              <li>Send confirmation + prep text</li>
+              <li>Add follow‑up task: “Confirm deposit”</li>
+            </ul>
+          </div>
+
+          <div class="mt-5 grid grid-cols-2 gap-3 text-sm">
+            <div class="rounded-2xl border border-slate-200 p-4">
+              <div class="text-slate-600">Text sent</div>
+              <div class="font-semibold mt-1">Confirmation</div>
+            </div>
+            <div class="rounded-2xl border border-slate-200 p-4">
+              <div class="text-slate-600">Calendar</div>
+              <div class="font-semibold mt-1">Auto‑scheduled</div>
+            </div>
+          </div>
+        </div>
+        <div class="absolute -z-10 -top-10 -right-10 h-48 w-48 rounded-full bg-slate-100 blur-2xl"></div>
+        <div class="absolute -z-10 -bottom-10 -left-10 h-48 w-48 rounded-full bg-emerald-50 blur-2xl"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem / Solution -->
+  <section class="border-t border-slate-200 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 py-14 grid md:grid-cols-2 gap-10">
+      <div class="rounded-3xl bg-white border border-slate-200 p-8 shadow-soft">
+        <h2 class="text-2xl font-semibold">The problem</h2>
+        <ul class="mt-4 space-y-3 text-slate-700 leading-relaxed">
+          <li>• Missed calls turn into missed revenue.</li>
+          <li>• Voicemail is ignored.</li>
+          <li>• The owner gets interrupted all day.</li>
+          <li>• Reschedules and FAQs eat up staff time.</li>
+        </ul>
+      </div>
+      <div class="rounded-3xl bg-white border border-slate-200 p-8 shadow-soft">
+        <h2 class="text-2xl font-semibold">The solution</h2>
+        <ul class="mt-4 space-y-3 text-slate-700 leading-relaxed">
+          <li>• FrontDesk AI answers 24/7 and captures every lead.</li>
+          <li>• Books and reschedules automatically during your available hours.</li>
+          <li>• Sends instant call summaries + next steps.</li>
+          <li>• Escalates to a human when needed.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="mx-auto max-w-7xl px-4 py-16">
+    <div class="max-w-2xl">
+      <h2 class="text-3xl font-semibold">Everything you need to run your front desk on autopilot</h2>
+      <p class="mt-3 text-slate-700">Designed for appointment‑based small businesses. Keep it simple at launch, then expand features as you grow.</p>
+    </div>
+
+    <div class="mt-10 grid md:grid-cols-3 gap-6">
+      <div class="rounded-3xl border border-slate-200 p-7 shadow-soft">
+        <div class="text-sm text-slate-600">Always on</div>
+        <div class="mt-2 text-xl font-semibold">24/7 live answering</div>
+        <p class="mt-3 text-slate-700">Never send customers to voicemail. Capture leads day and night with an on‑brand greeting.</p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 p-7 shadow-soft">
+        <div class="text-sm text-slate-600">Automated bookings</div>
+        <div class="mt-2 text-xl font-semibold">Scheduling + rescheduling</div>
+        <p class="mt-3 text-slate-700">Offer 2–3 available times and confirm instantly by text. Reduce back‑and‑forth.</p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 p-7 shadow-soft">
+        <div class="text-sm text-slate-600">Clarity</div>
+        <div class="mt-2 text-xl font-semibold">Instant call summaries</div>
+        <p class="mt-3 text-slate-700">Get the who/what/when plus next steps—so nothing falls through the cracks.</p>
+      </div>
+
+      <div class="rounded-3xl border border-slate-200 p-7 shadow-soft">
+        <div class="text-sm text-slate-600">Control</div>
+        <div class="mt-2 text-xl font-semibold">Rules + escalation</div>
+        <p class="mt-3 text-slate-700">Set VIP callers, after‑hours behavior, and when the AI should hand off to a person.</p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 p-7 shadow-soft">
+        <div class="text-sm text-slate-600">Organizer</div>
+        <div class="mt-2 text-xl font-semibold">Follow‑ups and time blocks</div>
+        <p class="mt-3 text-slate-700">Turn calls into tasks and schedule them intelligently—so your day stays workable.</p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 p-7 shadow-soft">
+        <div class="text-sm text-slate-600">On brand</div>
+        <div class="mt-2 text-xl font-semibold">Custom scripts + FAQs (Pro)</div>
+        <p class="mt-3 text-slate-700">Answer common questions, share pricing ranges, and apply your policies consistently.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="border-t border-slate-200 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-semibold">Built for busy owners</h2>
+        <p class="mt-3 text-slate-700">Here’s what early users typically say after switching from missed calls and voicemail. (We’re onboarding San Diego beta businesses now.)</p>
+      </div>
+
+      <div class="mt-10 grid lg:grid-cols-3 gap-6">
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <div class="text-sm text-slate-600">Med Spa Owner</div>
+          <p class="mt-3 text-slate-900 font-semibold">“We stopped losing leads after hours.”</p>
+          <p class="mt-3 text-slate-700">FrontDesk AI answers 24/7 and books into our availability. The summaries make follow-ups easy.</p>
+          <div class="mt-4 text-xs text-slate-500">San Diego • Beta</div>
+        </div>
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <div class="text-sm text-slate-600">Salon Manager</div>
+          <p class="mt-3 text-slate-900 font-semibold">“My team finally focuses on clients, not the phone.”</p>
+          <p class="mt-3 text-slate-700">Reschedules and FAQs used to interrupt us all day. Now we only step in when it matters.</p>
+          <div class="mt-4 text-xs text-slate-500">San Diego • Beta</div>
+        </div>
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <div class="text-sm text-slate-600">Small Business Owner</div>
+          <p class="mt-3 text-slate-900 font-semibold">“It feels like hiring a receptionist—without the overhead.”</p>
+          <p class="mt-3 text-slate-700">Calls get answered immediately, bookings land on the calendar, and I get a clean recap.</p>
+          <div class="mt-4 text-xs text-slate-500">San Diego • Beta</div>
+        </div>
+      </div>
+
+      <div class="mt-10 rounded-3xl bg-white border border-slate-200 p-8 shadow-soft">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div>
+            <h3 class="text-xl font-semibold">Want to be a featured case study?</h3>
+            <p class="mt-2 text-slate-700">We’ll tailor your script, set up your booking rules, and help you capture more appointments in the first 14 days.</p>
+          </div>
+          <a href="#demo" class="inline-flex items-center justify-center rounded-2xl bg-slate-950 px-6 py-3 text-white font-medium hover:opacity-95">Apply for beta</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="border-t border-slate-200 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-semibold">How it works</h2>
+        <p class="mt-3 text-slate-700">Onboarding is fast. You keep control. The assistant follows your rules.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-4 gap-6">
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <div class="text-xs font-semibold text-slate-600">STEP 1</div>
+          <div class="mt-2 font-semibold">Connect your calendar</div>
+          <p class="mt-2 text-slate-700 text-sm">Choose available hours, services, and durations.</p>
+        </div>
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <div class="text-xs font-semibold text-slate-600">STEP 2</div>
+          <div class="mt-2 font-semibold">Set scripts & rules</div>
+          <p class="mt-2 text-slate-700 text-sm">Greeting, FAQs, policies, VIP callers, and after‑hours behavior.</p>
+        </div>
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <div class="text-xs font-semibold text-slate-600">STEP 3</div>
+          <div class="mt-2 font-semibold">Forward your phone</div>
+          <p class="mt-2 text-slate-700 text-sm">FrontDesk AI answers 24/7 and captures every call.</p>
+        </div>
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <div class="text-xs font-semibold text-slate-600">STEP 4</div>
+          <div class="mt-2 font-semibold">Get booked + summarized</div>
+          <p class="mt-2 text-slate-700 text-sm">Appointments are booked, texts are sent, and you get a clean summary.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 rounded-3xl bg-white border border-slate-200 p-8 shadow-soft">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div>
+            <h3 class="text-xl font-semibold">Set up call forwarding in minutes</h3>
+            <p class="mt-2 text-slate-700">Keep your existing number. Forward calls to FrontDesk AI and we’ll answer 24/7 with your script.</p>
+            <ul class="mt-3 text-slate-700 text-sm list-disc pl-5 space-y-1">
+              <li><span class="font-medium">Option A:</span> Forward all calls to FrontDesk AI (recommended)</li>
+              <li><span class="font-medium">Option B:</span> Forward only missed/no-answer calls (backup mode)</li>
+              <li><span class="font-medium">Option C:</span> After-hours forwarding only</li>
+            </ul>
+          </div>
+          <a href="#demo" class="inline-flex items-center justify-center rounded-2xl border border-slate-200 px-6 py-3 font-medium hover:bg-slate-50">Get forwarding steps</a>
+        </div>
+      </div>
+
+<div class="mt-10 rounded-3xl bg-white border border-slate-200 p-8 shadow-soft">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div>
+            <h3 class="text-xl font-semibold">24/7 answering without waking you up</h3>
+            <p class="mt-2 text-slate-700">After hours, the AI can capture details, book the next available slot, and send you a morning recap. Pro adds VIP and urgency rules.</p>
+          </div>
+          <a href="#pricing" class="inline-flex items-center justify-center rounded-2xl bg-slate-950 px-6 py-3 text-white font-medium hover:opacity-95">See plans</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="mx-auto max-w-7xl px-4 py-16">
+    <div class="max-w-2xl">
+      <h2 class="text-3xl font-semibold">Simple pricing</h2>
+      <p class="mt-3 text-slate-700">Start with Regular. Upgrade to Pro when you want deeper customization and automation.</p>
+    </div>
+
+    <div class="mt-10 grid lg:grid-cols-2 gap-6">
+      <div class="rounded-3xl border border-slate-200 p-8 shadow-soft">
+        <div class="flex items-center justify-between">
+          <h3 class="text-xl font-semibold">Regular</h3>
+          <span class="rounded-full bg-slate-100 text-slate-700 text-xs px-3 py-1 font-medium">Most affordable</span>
+        </div>
+        <div class="mt-4">
+          <span class="text-4xl font-semibold">$79.99</span><span class="text-slate-600"> / month</span>
+        </div>
+        <p class="mt-2 text-slate-700">24/7 answering + booking into your available hours.</p>
+
+        <div class="mt-5 rounded-2xl bg-slate-50 p-4 text-sm text-slate-700">
+          <div class="font-semibold">What Regular includes</div>
+          <ul class="mt-2 list-disc pl-5 space-y-1">
+            <li>Standard booking + rescheduling</li>
+            <li>Basic business script (greeting + booking/reschedule + callback requests)</li>
+            <li>Text confirmations + owner summaries</li>
+            <li>Books only within the availability you set</li>
+          </ul>
+        </div>
+
+        <ul class="mt-6 space-y-3 text-slate-700">
+          <li>✓ 24/7 live answering</li>
+          <li>✓ Appointment booking + rescheduling</li>
+          <li>✓ Customer text confirmations</li>
+          <li>✓ Call summaries + lead capture</li>
+          <li>✓ Escalation to human (callback request)</li>
+        </ul>
+
+        <a href="#demo" class="mt-8 inline-flex w-full items-center justify-center rounded-2xl border border-slate-200 px-6 py-3 font-medium hover:bg-slate-50">Start Regular</a>
+        <p class="mt-3 text-xs text-slate-500">Cancel anytime. No long-term contracts.</p>
+      </div>
+
+      <div class="rounded-3xl border border-slate-900 p-8 shadow-soft bg-slate-950 text-white relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 h-48 w-48 rounded-full bg-white/10 blur-2xl"></div>
+        <div class="flex items-center justify-between">
+          <h3 class="text-xl font-semibold">Pro</h3>
+          <span class="rounded-full bg-white/10 text-white text-xs px-3 py-1 font-medium">Best value</span>
+        </div>
+        <div class="mt-4">
+          <span class="text-4xl font-semibold">$149.99</span><span class="text-white/70"> / month</span>
+        </div>
+        <p class="mt-2 text-white/80">Custom scripts, after-hours workflows, VIP rules, and schedule automation.</p>
+
+        <div class="mt-5 rounded-2xl bg-white/10 p-4 text-sm text-white/85">
+          <div class="font-semibold">What Pro adds</div>
+          <ul class="mt-2 list-disc pl-5 space-y-1">
+            <li>Custom FAQs (pricing ranges, prep info, policies)</li>
+            <li>After-hours intake + next-day booking or callback workflows</li>
+            <li>VIP caller rules + priority routing</li>
+            <li>Follow-up task creation + basic time-blocking (“schedule repair”)</li>
+          </ul>
+        </div>
+
+        <ul class="mt-6 space-y-3 text-white/85">
+          <li>✓ Everything in Regular</li>
+          <li>✓ After-hours workflows (intake + booking/callback)</li>
+          <li>✓ Custom scripts, FAQs, and policy handling</li>
+          <li>✓ VIP caller rules + priority routing</li>
+          <li>✓ Follow-up task creation + basic time blocking</li>
+          <li>✓ Priority onboarding/support</li>
+        </ul>
+
+        <a href="#demo" class="mt-8 inline-flex w-full items-center justify-center rounded-2xl bg-white px-6 py-3 font-medium text-slate-950 hover:opacity-95">Start Pro</a>
+        <p class="mt-3 text-xs text-white/70">Cancel anytime. No long-term contracts.</p>
+      </div>
+    </div>
+
+    <div class="mt-10 rounded-3xl border border-slate-200 p-8 bg-slate-50">
+      <h4 class="font-semibold">Quick ROI check</h4>
+      <p class="mt-2 text-slate-700">If FrontDesk AI saves you <span class="font-medium">1–2 staff hours/week</span> or captures just <span class="font-medium">one additional appointment</span> per month, it typically pays for itself.</p>
+    </div>
+
+    <div class="mt-10 rounded-3xl border border-slate-200 p-8 bg-white shadow-soft">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div>
+          <h3 class="text-xl font-semibold">Regular vs Pro — quick comparison</h3>
+          <p class="mt-2 text-slate-700">Both plans answer 24/7 and book into your available hours. Pro adds deeper customization and automation.</p>
+        </div>
+        <a href="#demo" class="inline-flex items-center justify-center rounded-2xl border border-slate-200 px-6 py-3 font-medium hover:bg-slate-50">Talk to us</a>
+      </div>
+
+      <div class="mt-8 overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead>
+            <tr class="text-slate-600">
+              <th class="py-3 pr-4">Feature</th>
+              <th class="py-3 pr-4">Regular</th>
+              <th class="py-3">Pro</th>
+            </tr>
+          </thead>
+          <tbody class="align-top">
+            <tr class="border-t border-slate-200">
+              <td class="py-4 pr-4 font-medium">24/7 live answering</td>
+              <td class="py-4 pr-4">✓</td>
+              <td class="py-4">✓</td>
+            </tr>
+            <tr class="border-t border-slate-200">
+              <td class="py-4 pr-4 font-medium">Booking + rescheduling</td>
+              <td class="py-4 pr-4">✓</td>
+              <td class="py-4">✓</td>
+            </tr>
+            <tr class="border-t border-slate-200">
+              <td class="py-4 pr-4 font-medium">Text confirmations</td>
+              <td class="py-4 pr-4">✓</td>
+              <td class="py-4">✓</td>
+            </tr>
+            <tr class="border-t border-slate-200">
+              <td class="py-4 pr-4 font-medium">Custom scripts + FAQs</td>
+              <td class="py-4 pr-4">—</td>
+              <td class="py-4">✓</td>
+            </tr>
+            <tr class="border-t border-slate-200">
+              <td class="py-4 pr-4 font-medium">After-hours workflows</td>
+              <td class="py-4 pr-4">Basic</td>
+              <td class="py-4">Advanced</td>
+            </tr>
+            <tr class="border-t border-slate-200">
+              <td class="py-4 pr-4 font-medium">VIP rules + routing</td>
+              <td class="py-4 pr-4">—</td>
+              <td class="py-4">✓</td>
+            </tr>
+            <tr class="border-t border-slate-200">
+              <td class="py-4 pr-4 font-medium">Follow-up tasks + time-blocking</td>
+              <td class="py-4 pr-4">—</td>
+              <td class="py-4">✓</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo / Contact -->
+  <section id="demo" class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 py-16 grid lg:grid-cols-2 gap-10">
+      <div>
+        <h2 class="text-3xl font-semibold">Book a demo</h2>
+        <p class="mt-3 text-slate-700">Tell us about your business and we’ll show you how FrontDesk AI can answer calls, book appointments, and send summaries.</p>
+
+        <div class="mt-8 rounded-3xl border border-slate-200 p-7 shadow-soft">
+          <h3 class="font-semibold">What you’ll get</h3>
+          <ul class="mt-4 space-y-2 text-slate-700">
+            <li>• A tailored call script for your services</li>
+            <li>• A booking rule setup (hours, buffers, deposits)</li>
+            <li>• A live demo of call summaries and lead capture</li>
+          </ul>
+        </div>
+
+        <p class="mt-6 text-xs text-slate-500">
+          Note: FrontDesk AI is not a medical provider and does not offer medical advice. For clinical questions, it can route callers to your staff.
+        </p>
+      </div>
+
+      <div class="rounded-3xl border border-slate-200 p-8 shadow-soft">
+        <div class="rounded-3xl border border-dashed border-slate-300 p-6 bg-slate-50">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <div class="text-sm text-slate-600">Instant booking</div>
+              <h3 class="mt-1 text-lg font-semibold">Add a live demo booking calendar</h3>
+              <p class="mt-2 text-sm text-slate-700">Prefer people book a demo without emailing? Drop your Calendly (or similar) link here.</p>
+            </div>
+            <a href="#" class="text-sm font-medium underline underline-offset-4 text-slate-900" onclick="return false;">Replace link</a>
+          </div>
+          <div class="mt-4 rounded-2xl bg-white border border-slate-200 p-4">
+            <p class="text-xs text-slate-500">Embed placeholder:</p>
+            <pre class="mt-2 text-xs text-slate-700 overflow-x-auto">&lt;iframe src="https://calendly.com/your-link/frontdeskai-demo" width="100%" height="650" frameborder="0"&gt;&lt;/iframe&gt;</pre>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <form id="demoForm" class="space-y-4">
+          <div>
+            <label class="text-sm font-medium" for="name">Name</label>
+            <input id="name" name="name" required class="mt-1 w-full rounded-2xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-slate-400" placeholder="Your name" />
+          </div>
+          <div>
+            <label class="text-sm font-medium" for="business">Business name</label>
+            <input id="business" name="business" required class="mt-1 w-full rounded-2xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-slate-400" placeholder="Business name" />
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div>
+              <label class="text-sm font-medium" for="phone">Phone</label>
+              <input id="phone" name="phone" required class="mt-1 w-full rounded-2xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-slate-400" placeholder="(###) ###-####" />
+            </div>
+            <div>
+              <label class="text-sm font-medium" for="email">Email</label>
+              <input id="email" type="email" name="email" required class="mt-1 w-full rounded-2xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-slate-400" placeholder="you@email.com" />
+            </div>
+          </div>
+          <div>
+            <label class="text-sm font-medium" for="type">Business type</label>
+            <select id="type" name="type" class="mt-1 w-full rounded-2xl border border-slate-200 px-4 py-3 bg-white focus:outline-none focus:ring-2 focus:ring-slate-400">
+              <option>Med Spa</option>
+              <option>Salon</option>
+              <option>Clinic</option>
+              <option>Auto</option>
+              <option>Cleaning</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-sm font-medium" for="message">What do you want FrontDesk AI to handle?</label>
+            <textarea id="message" name="message" rows="5" class="mt-1 w-full rounded-2xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-slate-400" placeholder="e.g., booking, rescheduling, FAQs, after-hours leads, deposits, VIP clients..."></textarea>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <button type="submit" class="inline-flex items-center justify-center rounded-2xl bg-slate-950 px-6 py-3 text-white font-medium shadow-soft hover:opacity-95">Request demo</button>
+            <a href="#pricing" class="inline-flex items-center justify-center rounded-2xl border border-slate-200 px-6 py-3 font-medium hover:bg-slate-50">Compare plans</a>
+          </div>
+
+          <p class="text-xs text-slate-500">This form opens your email app with the details filled in. You can swap to a real form backend later.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="border-t border-slate-200 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-semibold">FAQ</h2>
+        <p class="mt-3 text-slate-700">Short answers to the questions business owners ask first.</p>
+      </div>
+
+      <div class="mt-10 grid lg:grid-cols-2 gap-6">
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <button class="faqBtn w-full text-left">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">Does it really answer 24/7?</span>
+              <span class="text-slate-500">+</span>
+            </div>
+          </button>
+          <div class="faqPanel hidden mt-3 text-slate-700">
+            Yes—FrontDesk AI can answer calls around the clock. After hours, it can capture details and book the next available slot or request a callback (based on your rules).
+          </div>
+        </div>
+
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <button class="faqBtn w-full text-left">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">Will it book outside my business hours?</span>
+              <span class="text-slate-500">+</span>
+            </div>
+          </button>
+          <div class="faqPanel hidden mt-3 text-slate-700">
+            No. It only schedules into the availability you set. After hours it can still book future slots that fall within your open hours.
+          </div>
+        </div>
+
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <button class="faqBtn w-full text-left">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">Can it transfer to my staff?</span>
+              <span class="text-slate-500">+</span>
+            </div>
+          </button>
+          <div class="faqPanel hidden mt-3 text-slate-700">
+            Yes. You can choose when to escalate. Pro supports routing rules (VIP callers, urgent requests, specific service types).
+          </div>
+        </div>
+
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <button class="faqBtn w-full text-left">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">Is this safe for med spa questions?</span>
+              <span class="text-slate-500">+</span>
+            </div>
+          </button>
+          <div class="faqPanel hidden mt-3 text-slate-700">
+            FrontDesk AI is not a medical provider and does not give medical advice. It can handle booking and general info, and route clinical questions to your staff.
+          </div>
+        </div>
+
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <button class="faqBtn w-full text-left">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">How fast can I set it up?</span>
+              <span class="text-slate-500">+</span>
+            </div>
+          </button>
+          <div class="faqPanel hidden mt-3 text-slate-700">
+            Typically the same day for a basic setup: calendar connection, hours, services, and a simple script. Pro adds deeper customization.
+          </div>
+        </div>
+
+        <div class="rounded-3xl bg-white border border-slate-200 p-7 shadow-soft">
+          <button class="faqBtn w-full text-left">
+            <div class="flex items-center justify-between">
+              <span class="font-semibold">Do I need to change my phone number?</span>
+              <span class="text-slate-500">+</span>
+            </div>
+          </button>
+          <div class="faqPanel hidden mt-3 text-slate-700">
+            No. You can forward your existing number to FrontDesk AI, or use a new number if you prefer.
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 rounded-3xl border border-slate-200 p-8 bg-white shadow-soft">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div>
+            <h3 class="text-xl font-semibold">Ready to stop missing calls?</h3>
+            <p class="mt-2 text-slate-700">Book a demo and we’ll tailor FrontDesk AI to your services and booking rules.</p>
+          </div>
+          <a href="#demo" class="inline-flex items-center justify-center rounded-2xl bg-slate-950 px-6 py-3 text-white font-medium hover:opacity-95">Book a demo</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Privacy Policy -->
+  <section id="privacy" class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl font-semibold">Privacy Policy</h2>
+        <p class="mt-3 text-slate-700">Effective date: <span class="font-medium">January 14, 2026</span></p>
+
+        <div class="mt-8 space-y-6 text-slate-700 leading-relaxed">
+          <p>
+            This Privacy Policy explains how <span class="font-medium">FrontDeskAI.com</span> (“FrontDesk AI,” “we,” “us,” or “our”) collects, uses, and shares information when you use our website and services (the “Service”).
+          </p>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">1) Information we collect</h3>
+            <ul class="mt-2 list-disc pl-5 space-y-2">
+              <li><span class="font-medium">Account & business info:</span> name, business name, email, phone number, service configuration, scripts, business hours, and booking rules.</li>
+              <li><span class="font-medium">Call & message data:</span> caller phone numbers, call metadata (time, duration), transcripts, summaries, and (if enabled) recordings.</li>
+              <li><span class="font-medium">Calendar data:</span> availability and event details you choose to connect for scheduling.</li>
+              <li><span class="font-medium">Website form data:</span> information you submit through demo/contact forms.</li>
+              <li><span class="font-medium">Usage data:</span> basic analytics about how the Service is used (e.g., feature usage, performance metrics).</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">2) How we use information</h3>
+            <ul class="mt-2 list-disc pl-5 space-y-2">
+              <li>Provide, maintain, and improve the Service (answer calls, schedule appointments, deliver summaries).</li>
+              <li>Configure your AI assistant and enforce your business rules (after-hours workflows, escalation).</li>
+              <li>Communicate with you about onboarding, support, and updates.</li>
+              <li>Prevent fraud, abuse, and security incidents.</li>
+              <li>Comply with legal obligations.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">3) How we share information</h3>
+            <p class="mt-2">We may share information with:</p>
+            <ul class="mt-2 list-disc pl-5 space-y-2">
+              <li><span class="font-medium">Service providers</span> that help us deliver the Service (telephony, messaging, hosting, analytics, AI processing).</li>
+              <li><span class="font-medium">Your team</span> and authorized users you add to your account.</li>
+              <li><span class="font-medium">Legal and safety</span> situations (to comply with law, enforce terms, or protect rights/safety).</li>
+            </ul>
+            <p class="mt-2">We do not sell your personal information.</p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">4) Call recording and consent</h3>
+            <p class="mt-2">
+              Some jurisdictions require consent for call recording. You are responsible for enabling appropriate disclosures and obtaining any required consent from callers.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">5) Data retention</h3>
+            <p class="mt-2">We retain information as needed to provide the Service and for legitimate business purposes. You may request deletion subject to legal and operational requirements.</p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">6) Security</h3>
+            <p class="mt-2">We use reasonable safeguards designed to protect information. No system is 100% secure.</p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">7) Contact</h3>
+            <p class="mt-2">For privacy questions, contact: <span class="font-medium">alexagoubi@gmail.com</span></p>
+          </div>
+
+          <p class="text-xs text-slate-500">This template is for general informational purposes and is not legal advice. Consider having counsel review for your specific operations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Terms of Service -->
+  <section id="terms" class="border-t border-slate-200 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl font-semibold">Terms of Service</h2>
+        <p class="mt-3 text-slate-700">Effective date: <span class="font-medium">January 14, 2026</span></p>
+
+        <div class="mt-8 space-y-6 text-slate-700 leading-relaxed">
+          <p>
+            These Terms of Service (“Terms”) govern your use of <span class="font-medium">FrontDeskAI.com</span> and the FrontDesk AI service (the “Service”). By using the Service, you agree to these Terms.
+          </p>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">1) The Service</h3>
+            <p class="mt-2">FrontDesk AI provides AI-assisted call handling, scheduling, messaging, summaries, and related features for businesses. The Service may change over time.</p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">2) Your responsibilities</h3>
+            <ul class="mt-2 list-disc pl-5 space-y-2">
+              <li>You are responsible for the accuracy of your business information, hours, services, scripts, and policies.</li>
+              <li>You are responsible for complying with applicable laws (including privacy, call recording consent, and messaging rules).</li>
+              <li>You will not use the Service for unlawful, harmful, or deceptive activities.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">3) AI limitations</h3>
+            <p class="mt-2">AI outputs may be inaccurate or incomplete. You are responsible for reviewing and validating important information. FrontDesk AI is not a substitute for professional advice (medical, legal, financial).</p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">4) Payments and billing</h3>
+            <p class="mt-2">Plans are billed monthly. Taxes may apply. You can cancel anytime; cancellations take effect at the end of the current billing period.</p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">5) Disclaimers</h3>
+            <p class="mt-2">THE SERVICE IS PROVIDED “AS IS” WITHOUT WARRANTIES OF ANY KIND. WE DO NOT GUARANTEE BOOKINGS OR THAT THE SERVICE WILL BE UNINTERRUPTED OR ERROR-FREE.</p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">6) Limitation of liability</h3>
+            <p class="mt-2">TO THE MAXIMUM EXTENT PERMITTED BY LAW, FRONTDESK AI WILL NOT BE LIABLE FOR INDIRECT OR CONSEQUENTIAL DAMAGES, OR ANY LOSS OF PROFITS, REVENUE, DATA, OR GOODWILL.</p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-semibold text-slate-900">7) Contact</h3>
+            <p class="mt-2">Questions about these Terms: <span class="font-medium">alexagoubi@gmail.com</span></p>
+          </div>
+
+          <p class="text-xs text-slate-500">This template is for general informational purposes and is not legal advice. Consider having counsel review for your specific operations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-10">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-2xl bg-slate-950 text-white grid place-items-center font-bold">FD</div>
+          <div>
+            <div class="font-semibold">FrontDesk AI</div>
+            <div class="text-sm text-slate-600">24/7 AI receptionist + scheduler</div>
+          </div>
+        </div>
+        <div class="text-sm text-slate-600">
+          <a class="hover:text-slate-900" href="#pricing">Pricing</a>
+          <span class="mx-2">•</span>
+          <a class="hover:text-slate-900" href="#faq">FAQ</a>
+          <span class="mx-2">•</span>
+          <a class="hover:text-slate-900" href="#testimonials">Testimonials</a>
+          <span class="mx-2">•</span>
+          <a class="hover:text-slate-900" href="#privacy">Privacy</a>
+          <span class="mx-2">•</span>
+          <a class="hover:text-slate-900" href="#terms">Terms</a>
+          <span class="mx-2">•</span>
+          <a class="hover:text-slate-900" href="#demo">Contact</a>
+        </div>
+      </div>
+      <div class="mt-8 text-xs text-slate-500">
+        © <span id="year"></span> FrontDesk AI. All rights reserved. <span class=\"text-slate-400\">•</span> frontdeskai.com
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // FAQ accordion
+    const faqBtns = document.querySelectorAll('.faqBtn');
+    faqBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const panel = btn.parentElement.querySelector('.faqPanel');
+        panel.classList.toggle('hidden');
+      });
+    });
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Demo form -> mailto (simple MVP; replace with backend later)
+    const form = document.getElementById('demoForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const name = data.get('name') || '';
+      const business = data.get('business') || '';
+      const phone = data.get('phone') || '';
+      const email = data.get('email') || '';
+      const type = data.get('type') || '';
+      const message = data.get('message') || '';
+
+      const subject = encodeURIComponent('FrontDesk AI Demo Request');
+      const body = encodeURIComponent(
+        `Name: ${name}\nBusiness: ${business}\nPhone: ${phone}\nEmail: ${email}\nType: ${type}\n\nWhat they want help with:\n${message}\n`
+      );
+
+      // TODO: replace with your business email
+      const to = 'alexagoubi@gmail.com';
+      window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
